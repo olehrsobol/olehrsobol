@@ -48,13 +48,14 @@ Feel free to check out my __[resume](https://drive.google.com/file/d/1k3xAIdZeqA
 ## Test Artifacts
 
 <ul>
-<li><a href="https://github.com/olehrsobol/Website-Testing">Website Testing</a></li>
-<li><a href="https://github.com/olehrsobol/API-Testing">API Testing</a></li>
-<li><a href="https://github.com/olehrsobol/Mobile-Testing">Mobile Testing</a></li>
-<li><a href="https://github.com/olehrsobol/SQL-PostgreSQL-Testing">PostgreSQL Testing</a></li>
-<li><a href="https://github.com/olehrsobol/NoSQL-MongoDB-Testing">MongoDB Testing</a></li>
-<li><a href="https://github.com/olehrsobol/Charles-Proxy-Testing">Charles Proxy Testing</a></li>
-<li><a href="https://github.com/olehrsobol/Fiddler-Everywhere-Testing">Fiddler Everywhere Testing</a></li>
+  <li><a href="https://github.com/olehrsobol/Website-Testing">Website Testing</a></li>
+  <li><a href="https://github.com/olehrsobol/API-Testing">API Testing</a></li>
+  <li><a href="https://github.com/olehrsobol/Mobile-Testing">Mobile Testing</a></li>
+  <li><a href="https://github.com/olehrsobol/SQL-PostgreSQL-Testing">PostgreSQL Testing</a></li>
+  <li><a href="https://github.com/olehrsobol/NoSQL-MongoDB-Testing">MongoDB Testing</a></li>
+  <li><a href="https://github.com/olehrsobol/Charles-Proxy-Testing">Charles Proxy Testing</a></li>
+  <li><a href="https://github.com/olehrsobol/Fiddler-Everywhere-Testing">Fiddler Everywhere Testing</a></li>
+  <li><a href="https://github.com/olehrsobol/Demo-Web-Shop-UI-Automation">Automated UI Testing</a></li>
 </ul>
 
 <h3 align="center">📩 <u><strong>Contact details</strong></u></h3>
