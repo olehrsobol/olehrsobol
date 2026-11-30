@@ -56,6 +56,7 @@ Feel free to check out my __[resume](https://drive.google.com/file/d/1k3xAIdZeqA
   <li><a href="https://github.com/olehrsobol/Charles-Proxy-Testing">Charles Proxy Testing</a></li>
   <li><a href="https://github.com/olehrsobol/Fiddler-Everywhere-Testing">Fiddler Everywhere Testing</a></li>
   <li><a href="https://github.com/olehrsobol/Demo-Web-Shop-UI-Automation">Automated UI Testing</a></li>
+  <li><a href="https://github.com/olehrsobol/ReqRes-API-Automation">Automated API Testing</a></li>
 </ul>
 
 <h3 align="center">📩 <u><strong>Contact details</strong></u></h3>
