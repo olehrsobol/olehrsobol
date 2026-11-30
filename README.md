@@ -47,7 +47,7 @@ Feel free to check out my __[resume](https://drive.google.com/file/d/1k3xAIdZeqA
 
 ## Test Artifacts
 
-<ul>
+<ol>
   <li><a href="https://github.com/olehrsobol/Website-Testing">Website Testing</a></li>
   <li><a href="https://github.com/olehrsobol/API-Testing">API Testing</a></li>
   <li><a href="https://github.com/olehrsobol/Mobile-Testing">Mobile Testing</a></li>
@@ -57,7 +57,7 @@ Feel free to check out my __[resume](https://drive.google.com/file/d/1k3xAIdZeqA
   <li><a href="https://github.com/olehrsobol/Fiddler-Everywhere-Testing">Fiddler Everywhere Testing</a></li>
   <li><a href="https://github.com/olehrsobol/Demo-Web-Shop-UI-Automation">Automated UI Testing</a></li>
   <li><a href="https://github.com/olehrsobol/ReqRes-API-Automation">Automated API Testing</a></li>
-</ul>
+</ol>
 
 <h3 align="center">📩 <u><strong>Contact details</strong></u></h3>
 
